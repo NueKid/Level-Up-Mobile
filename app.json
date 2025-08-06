@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "levelupMobile",
+    "slug": "levelupMobile",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
