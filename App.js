@@ -1,14 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
+import Main from './screens/MainComponent';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Level-Up Journal</Text>
-      <Text>And so, it begins...</Text>
-      <StatusBar style="auto" />
-    </View>
+    <Main />
   );
 }
 
