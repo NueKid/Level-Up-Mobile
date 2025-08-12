@@ -5,7 +5,7 @@ import * as Progress from 'react-native-progress';
 const MajorGoalProg = () => {
     return (
         <Card>
-            <Card.Title>Major Goals Progress</Card.Title>
+            <Text style={{ textAlign: 'center', fontSize: 16, marginBottom: 10 }}>Major Goals Progress</Text>
             <Card.Divider />
             <View style={{ backgroundColor: '#fff', borderRadius: 10 }}>
                 <Text>Lose 20 Lbs</Text>

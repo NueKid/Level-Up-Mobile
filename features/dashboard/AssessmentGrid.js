@@ -1,5 +1,5 @@
 import React from "react";
-import { View, Text, StyleSheet, Dimensions, ScrollView } from "react-native";
+import { Text } from "react-native";
 import { Card } from 'react-native-elements';
 import Svg, { Line, Circle, Polygon, Text as SvgText } from 'react-native-svg';
 
@@ -39,7 +39,7 @@ const AssesssmentGrid = ({ data }) => {
 
     return (
         <Card>
-            <Card.Title style={{ fontSize: 16, marginBottom: 10 }}>Assessment Grid</Card.Title>
+            <Text style={{ textAlign: 'center', fontSize: 16, marginBottom: 10 }}>Assessment Grid</Text>
             <Card.Divider />
             <Svg height={size} width={size}>
                 {/* Radial lines and ticks */}

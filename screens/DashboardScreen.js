@@ -20,7 +20,6 @@ const Dashboard = () => {
     return (
         <ScrollView>
             <View style={{ alignItems: 'center'}}>
-                <Text style={{ fontSize: 18, marginBottom: 10 }}>Dashboard</Text>
                 <AssessmentGrid data={sampleData} />
                 <MajorGoalProg />
                 <QuarterGoalProg />

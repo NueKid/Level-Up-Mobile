@@ -5,7 +5,7 @@ import * as Progress from 'react-native-progress';
 const QuarterGoalProg = () => {
     return (
         <Card>
-            <Card.Title>Quarterly Goals Progress</Card.Title>
+            <Text style={{ textAlign: 'center', fontSize: 16, marginBottom: 10 }}>Quarterly Goals Progress</Text>
             <Card.Divider />
                 <Text>Lose 5 Lbs</Text>
                 <Progress.Bar progress={0.3} width={300} style={styles.progressBar}/>
