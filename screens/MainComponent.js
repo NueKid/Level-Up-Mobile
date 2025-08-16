@@ -9,6 +9,7 @@ import {
 import { Icon } from 'react-native-elements';
 import { getFocusedRouteNameFromRoute } from '@react-navigation/native';
 import DashboardScreen from "./DashboardScreen";
+import MajorGoalsScreen from './MajorGoalsScreen';
 import Dashboard from './DashboardScreen';
 
 const Drawer = createDrawerNavigator();
@@ -22,7 +23,7 @@ const DashboardNavigator = () => {
     const Stack = createStackNavigator();
     return (
         <Stack.Navigator screenOptions={screenOptions}>
-            <Stack.Screen 
+            <Stack.Screen
                 name='Dashboard'
                 component={DashboardScreen}
                 options={({ navigation }) => ({
@@ -30,6 +31,29 @@ const DashboardNavigator = () => {
                     headerLeft: () => (
                         <Icon 
                             name='dashboard'
+                            type='font-awesome'
+                            iconStyle={styles.stackIcon}
+                            onPress={() => navigation.toggleDrawer()}
+                        />
+                    ),
+                })}
+            />
+        </Stack.Navigator>
+    );
+};
+
+const MajorGoalNavigator = () => {
+    const Stack = createStackNavigator();
+    return (
+        <Stack.Navigator screenOptions={screenOptions}>
+            <Stack.Screen 
+                name='MajorGoals'
+                component={MajorGoalsScreen}
+                options={({ navigation }) => ({
+                    title: 'Major Goals',
+                    headerLeft: () => (
+                        <Icon
+                            name='bullseye'
                             type='font-awesome'
                             iconStyle={styles.stackIcon}
                             onPress={() => navigation.toggleDrawer()}
@@ -77,6 +101,23 @@ const Main = () => {
                         drawerIcon: ({ color }) => (
                         <Icon
                             name="dashboard"
+                            type="font-awesome"
+                            size={24}
+                            iconStyle={{ width: 24 }}
+                            color={color}
+                        />
+                        ),
+                    }}
+                />
+                <Drawer.Screen
+                    name="MajorGoalNav"
+                    component={MajorGoalNavigator}
+                    options={{
+                        title: "Major Goals",
+                        headerShown: false,
+                        drawerIcon: ({ color }) => (
+                        <Icon
+                            name="bullseye"
                             type="font-awesome"
                             size={24}
                             iconStyle={{ width: 24 }}
